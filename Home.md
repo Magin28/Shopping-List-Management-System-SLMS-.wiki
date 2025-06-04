@@ -50,14 +50,7 @@ turbokoxpl – grafika, tryb ciemny/jasny, optymalizacje
 Upewnij się, że masz zainstalowanego Pythona 3.11+
 
 Zainstaluj wymagane biblioteki:
-
-bash
-Kopiuj
-Edytuj
 pip install reportlab
 Uruchom aplikację:
 
-bash
-Kopiuj
-Edytuj
 python main.py
